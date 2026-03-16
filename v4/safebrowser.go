@@ -69,7 +69,7 @@
 //
 // For more information, see the API developer's guide:
 //	https://developers.google.com/safe-browsing/
-package safebrowsing
+package v4
 
 import (
 	"context"

@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package safebrowsing
+package v4
 
 // The logic below deals with extracting patterns from a URL.
 // Patterns are all the possible host-suffix and path-prefix fragments for

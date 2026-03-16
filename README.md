@@ -1,11 +1,19 @@
 [![Build Status](https://travis-ci.org/google/safebrowsing.svg?branch=master)](https://travis-ci.org/google/safebrowsing)
 
-# Reference Implementation for the Usage of Google Safe Browsing APIs (v4)
+# Reference Implementation for the Usage of Google Safe Browsing APIs
 
-The `safebrowsing` Go package can be used with the
-[Google Safe Browsing APIs (v4)](https://developers.google.com/safe-browsing/v4/)
-to access the Google Safe Browsing lists of unsafe web resources. Inside the
-`cmd` sub-directory, you can find two programs: `sblookup` and `sbserver`. The
+The `safebrowsing` Go package provides implementations for the
+[Google Safe Browsing APIs](https://developers.google.com/safe-browsing/)
+to access the Google Safe Browsing lists of unsafe web resources.
+
+## API Versions
+
+- **v4** (`github.com/google/safebrowsing/v4`): Legacy v4 API implementation
+- **v5** (`github.com/google/safebrowsing/v5`): New v5 API implementation (in development)
+
+The root package (`github.com/google/safebrowsing`) currently provides the v4 API for backwards compatibility.
+
+Inside the `cmd` sub-directory, you can find two programs: `sblookup` and `sbserver`. The
 `sbserver` program creates a proxy local server to check URLs and a URL
 redirector to redirect users to a warning page for unsafe URLs. The `sblookup`
 program is a command line service that can also be used to check URLs.
@@ -19,8 +27,11 @@ documentation provide more details on fine tuning the parameters if desired.
 
 To use the `safebrowsing` Go package you must obtain an *API key* from the
 [Google Developer Console](https://console.developers.google.com/). For more
-information, see the *Get Started* section of the Google Safe Browsing APIs (v4)
+information, see the *Get Started* section of the Google Safe Browsing APIs
 documentation.
+
+- For v4 API: [Safe Browsing APIs (v4)](https://developers.google.com/safe-browsing/v4/)
+- For v5 API: [Safe Browsing API (v5)](https://developers.google.com/safe-browsing/reference)
 
 
 # How to Build

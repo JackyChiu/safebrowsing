@@ -19,9 +19,11 @@
 // If an error occurred, debug information may be printed to STDERR.
 //
 // To build the tool:
+//
 //	$ go get github.com/google/safebrowsing/cmd/sblookup
 //
 // Example usage:
+//
 //	$ sblookup -apikey $APIKEY
 //	https://google.com
 //	Safe URL: https://google.com

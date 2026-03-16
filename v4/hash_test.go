@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package safebrowsing
+package v4
 
 import (
 	"bytes"
@@ -36,7 +36,7 @@ var (
 
 func getTestHashes() [][]hashPrefix {
 	loadOnce.Do(func() {
-		b, err := ioutil.ReadFile("testdata/hashes.gob")
+		b, err := ioutil.ReadFile("../testdata/hashes.gob")
 		if err != nil {
 			panic(err)
 		}
